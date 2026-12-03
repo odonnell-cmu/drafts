@@ -1,0 +1,5 @@
+{
+  "title": "The Lookup Lower Bound: Exact implementations, Strassen geometry, and the parity-time hierarchy",
+  "authors": "",
+  "abstract": "A table has 2^w entries of w bits each. Checking a batch of 2^w proposed answers takes Ω(2^w w^(1+ε)) size in a bounded-degree binary tensor network over 𝔽₂, for some ε > 0. We develop the two uses of a putative cheap lookup. Fixing the addresses supplies equality wires and produces a metric expander. At a later width, tabulating short local computations turns a geometric saving in shared wires into a saving in ordinary network size. Between these two steps lies a finite implementation problem. We give the tensor identity, the simultaneous placement of its factors, and the costs of making these choices. A uniform compiler for long computations then turns a small universal batch into a parity machine with sublinear advice. A time hierarchy rules out that machine."
+}
