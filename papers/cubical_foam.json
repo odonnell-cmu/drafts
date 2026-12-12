@@ -1,0 +1,5 @@
+{
+  "title": "Cubical foam in dimension three: A lower bound and the exact convex optimum",
+  "authors": "",
+  "abstract": "How little surface area can a shape have if its integer translates tile three-dimensional space? This note gives computer-assisted bounds of 5.4503375 and 5.601957. Among convex tiles, the unique minimizer up to translation and signed coordinate permutations is the unrelaxed fourteen-faced polyhedron of Kindler, O’Donnell, Rao and Wigderson, with surface area approximately 5.61205033. The unrestricted lower bound uses planar slices one unit apart. The convex proof uses weighted spanning trees of K₄."
+}
