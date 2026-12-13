@@ -1,0 +1,5 @@
+{
+  "title": "Euclidean metrics are Strassen metrics",
+  "authors": "",
+  "abstract": "Put a party at each corner of a square. Can a single spectral point assign log value 1 to a bit shared along a side and √2 to a bit shared across a diagonal, in suitable units? Averaging cut ranks almost works, but fails on direct sums. These notes give a complete exposition of OpenAI’s proof that every finite Euclidean metric is a Strassen metric over every field. The proof constructs a line, shows that a largest possible Euclidean dimension would yield two faster ways to simulate a computation, and uses diagonalization to rule out their coexistence."
+}
