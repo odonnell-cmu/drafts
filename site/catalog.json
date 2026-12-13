@@ -848,5 +848,27 @@
         "abstract": "Put a party at each corner of a square. Can a single spectral point assign log value 1 to a bit shared along a side and √2 to a bit shared across a diagonal, in suitable units? Averaging cut ranks almost works, but fails on direct sums. These notes give a complete exposition of OpenAI’s proof that every finite Euclidean metric is a Strassen metric over every field. The proof constructs a line, shows that a largest possible Euclidean dimension would yield two faster ways to simulate a computation, and uses diagonalization to rule out their coexistence."
       }
     ]
+  },
+  {
+    "id": "lps_undergraduate",
+    "title": "Why the LPS graphs are Ramanujan",
+    "authors": "",
+    "abstract": "These notes give a proof of the Ramanujan bound for the Lubotzky–Phillips–Sarnak graphs aimed at advanced undergraduates. We count closed walks that never immediately reverse a step, even where the last step meets the first. A sum-of-squares identity turns this count into a difference of two counts on an infinite graph of marked plane lattices. An exact count on that graph lets us parametrize the walks using finite fields. The sharp eigenvalue bound then comes from a square-root estimate for how often a polynomial splits, proved by linear algebra.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-13T20:34:02Z",
+        "sha256": "b41d1cf8a3d9309c7b10568360e6738d490df2aaca75b2d32f5f48ddd6a3d0fc",
+        "bytes": 454115,
+        "path": "archive/b41d1cf8a3d9309c7b10568360e6738d490df2aaca75b2d32f5f48ddd6a3d0fc/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/7b9e5b01c7a02e3840a1cdac410e8dcfe6630ea0/papers/lps_undergraduate.pdf",
+        "sourceCommit": "7b9e5b01c7a02e3840a1cdac410e8dcfe6630ea0",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/7b9e5b01c7a02e3840a1cdac410e8dcfe6630ea0",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/49160405004",
+        "title": "Why the LPS graphs are Ramanujan",
+        "authors": "",
+        "abstract": "These notes give a proof of the Ramanujan bound for the Lubotzky–Phillips–Sarnak graphs aimed at advanced undergraduates. We count closed walks that never immediately reverse a step, even where the last step meets the first. A sum-of-squares identity turns this count into a difference of two counts on an infinite graph of marked plane lattices. An exact count on that graph lets us parametrize the walks using finite fields. The sharp eigenvalue bound then comes from a square-root estimate for how often a polynomial splits, proved by linear algebra."
+      }
+    ]
   }
 ]
