@@ -768,5 +768,27 @@
         "abstract": "How little surface area can a shape have if its integer translates tile three-dimensional space? This note gives computer-assisted bounds of 5.4503375 and 5.601957. Among convex tiles, the unique minimizer up to translation and signed coordinate permutations is the unrelaxed fourteen-faced polyhedron of Kindler, O’Donnell, Rao and Wigderson, with surface area approximately 5.61205033. The unrestricted lower bound uses planar slices one unit apart. The convex proof uses weighted spanning trees of K₄."
       }
     ]
+  },
+  {
+    "id": "abc",
+    "title": "The abc conjecture: Prime factors, shared bits, and diagonalization",
+    "authors": "",
+    "abstract": "Every prime p costs log₂ p dollars to unlock. Additional copies are free. Alice and Bob choose coprime positive integers a and b, and Charlie sells their sum c for log₂ c dollars after the team pays for all the prime factors of abc. Can they keep even one percent of the sale price on arbitrarily large sales? This exposition reconstructs the proposed proof of the integer abc conjecture from a complexity-theoretic perspective. A matrix-rank argument about finding a marked position leads to tensor restrictions, Euclidean geometry, and a simulation of a random-access machine running on its own description.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-13T01:28:31Z",
+        "sha256": "bc73e7f925dba3fbb267f908d288a03e0a26c0046e863e83b1cb18172bb95ed4",
+        "bytes": 1496480,
+        "path": "archive/bc73e7f925dba3fbb267f908d288a03e0a26c0046e863e83b1cb18172bb95ed4/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/468b302498111ad204a06fd0a373afdadc6d033f/papers/abc.pdf",
+        "sourceCommit": "468b302498111ad204a06fd0a373afdadc6d033f",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/468b302498111ad204a06fd0a373afdadc6d033f",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/49051264203",
+        "title": "The abc conjecture: Prime factors, shared bits, and diagonalization",
+        "authors": "",
+        "abstract": "Every prime p costs log₂ p dollars to unlock. Additional copies are free. Alice and Bob choose coprime positive integers a and b, and Charlie sells their sum c for log₂ c dollars after the team pays for all the prime factors of abc. Can they keep even one percent of the sale price on arbitrarily large sales? This exposition reconstructs the proposed proof of the integer abc conjecture from a complexity-theoretic perspective. A matrix-rank argument about finding a marked position leads to tensor restrictions, Euclidean geometry, and a simulation of a random-access machine running on its own description."
+      }
+    ]
   }
 ]
