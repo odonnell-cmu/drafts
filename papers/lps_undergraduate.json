@@ -1,0 +1,5 @@
+{
+  "title": "Why the LPS graphs are Ramanujan",
+  "authors": "",
+  "abstract": "These notes give a proof of the Ramanujan bound for the Lubotzky–Phillips–Sarnak graphs aimed at advanced undergraduates. We count closed walks that never immediately reverse a step, even where the last step meets the first. A sum-of-squares identity turns this count into a difference of two counts on an infinite graph of marked plane lattices. An exact count on that graph lets us parametrize the walks using finite fields. The sharp eigenvalue bound then comes from a square-root estimate for how often a polynomial splits, proved by linear algebra."
+}
