@@ -795,7 +795,7 @@
     "id": "witt_vectors",
     "title": "Witt vectors as a data structure",
     "authors": "",
-    "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. These notes develop Witt vectors as a way to store a residue modulo pˢ in s field elements and compile arithmetic into circuits over the field with p elements. The compiler preserves formal identities, degree and order of vanishing. Along the way we count closed walks, test polynomial identities and see how carries enter Taylor expansions.",
+    "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. Part I asks for a data structure that stores a residue modulo pˢ in s field elements and a compiler that preserves formal identities, degree and order of vanishing. Part II uses these guarantees to test polynomial identities and explore how carries enter Taylor expansions. Part III constructs Witt vectors, proves the guarantees and counts closed walks to bound the circuit size.",
     "versions": [
       {
         "number": 1,
@@ -810,6 +810,20 @@
         "title": "Witt vectors as a data structure",
         "authors": "",
         "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. These notes develop Witt vectors as a way to store a residue modulo pˢ in s field elements and compile arithmetic into circuits over the field with p elements. The compiler preserves formal identities, degree and order of vanishing. Along the way we count closed walks, test polynomial identities and see how carries enter Taylor expansions."
+      },
+      {
+        "number": 2,
+        "recordedAt": "2026-12-13T18:02:01Z",
+        "sha256": "e80c592d9f1ebb3089b79445ab76332d47c163c488b662564934bfb30a2245bc",
+        "bytes": 243284,
+        "path": "archive/e80c592d9f1ebb3089b79445ab76332d47c163c488b662564934bfb30a2245bc/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/dd100a79ebbef8f597a4a8b98a583aa227d31808/papers/witt_vectors.pdf",
+        "sourceCommit": "dd100a79ebbef8f597a4a8b98a583aa227d31808",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/dd100a79ebbef8f597a4a8b98a583aa227d31808",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/49144189164",
+        "title": "Witt vectors as a data structure",
+        "authors": "",
+        "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. Part I asks for a data structure that stores a residue modulo pˢ in s field elements and a compiler that preserves formal identities, degree and order of vanishing. Part II uses these guarantees to test polynomial identities and explore how carries enter Taylor expansions. Part III constructs Witt vectors, proves the guarantees and counts closed walks to bound the circuit size."
       }
     ]
   }
