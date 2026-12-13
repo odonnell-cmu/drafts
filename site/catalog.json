@@ -795,7 +795,7 @@
     "id": "witt_vectors",
     "title": "Witt vectors as a data structure",
     "authors": "",
-    "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. Part I asks for a data structure that stores a residue modulo pˢ in s field elements and a compiler that preserves formal identities, degree and order of vanishing. Part II uses these guarantees to test polynomial identities and explore how carries enter Taylor expansions. Part III constructs Witt vectors, proves the guarantees and counts closed walks to bound the circuit size.",
+    "abstract": "We want to store an integer modulo pˢ in s cells, each holding one element of the field with p elements. Can we implement arithmetic by polynomial circuits that preserve formal identities, degree and order of vanishing? These notes give a specification for such a compiler, explore its applications, and then construct it using Witt vectors. We show how carries affect Taylor coefficients and develop the tools used in the abc argument, including a bound on high-order zeros and an estimate for how many repeated factors survive a perturbation.",
     "versions": [
       {
         "number": 1,
@@ -824,6 +824,20 @@
         "title": "Witt vectors as a data structure",
         "authors": "",
         "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. Part I asks for a data structure that stores a residue modulo pˢ in s field elements and a compiler that preserves formal identities, degree and order of vanishing. Part II uses these guarantees to test polynomial identities and explore how carries enter Taylor expansions. Part III constructs Witt vectors, proves the guarantees and counts closed walks to bound the circuit size."
+      },
+      {
+        "number": 3,
+        "recordedAt": "2026-12-13T20:50:00Z",
+        "sha256": "157fcbcf776167582131d94a1a9939c4d540caad53ad5f1cc4d380e2422ee283",
+        "bytes": 360704,
+        "path": "archive/157fcbcf776167582131d94a1a9939c4d540caad53ad5f1cc4d380e2422ee283/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/329dc44a07dc1d01cad45e9324927beb836980f4/papers/witt_vectors.pdf",
+        "sourceCommit": "329dc44a07dc1d01cad45e9324927beb836980f4",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/329dc44a07dc1d01cad45e9324927beb836980f4",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/49162093539",
+        "title": "Witt vectors as a data structure",
+        "authors": "",
+        "abstract": "We want to store an integer modulo pˢ in s cells, each holding one element of the field with p elements. Can we implement arithmetic by polynomial circuits that preserve formal identities, degree and order of vanishing? These notes give a specification for such a compiler, explore its applications, and then construct it using Witt vectors. We show how carries affect Taylor coefficients and develop the tools used in the abc argument, including a bound on high-order zeros and an estimate for how many repeated factors survive a perturbation."
       }
     ]
   },
