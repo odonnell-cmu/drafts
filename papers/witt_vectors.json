@@ -1,5 +1,5 @@
 {
   "title": "Witt vectors as a data structure",
   "authors": "",
-  "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. These notes develop Witt vectors as a way to store a residue modulo pˢ in s field elements and compile arithmetic into circuits over the field with p elements. The compiler preserves formal identities, degree and order of vanishing. Along the way we count closed walks, test polynomial identities and see how carries enter Taylor expansions."
+  "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. Part I asks for a data structure that stores a residue modulo pˢ in s field elements and a compiler that preserves formal identities, degree and order of vanishing. Part II uses these guarantees to test polynomial identities and explore how carries enter Taylor expansions. Part III constructs Witt vectors, proves the guarantees and counts closed walks to bound the circuit size."
 }
