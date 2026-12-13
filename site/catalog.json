@@ -790,5 +790,27 @@
         "abstract": "Every prime p costs log₂ p dollars to unlock. Additional copies are free. Alice and Bob choose coprime positive integers a and b, and Charlie sells their sum c for log₂ c dollars after the team pays for all the prime factors of abc. Can they keep even one percent of the sale price on arbitrarily large sales? This exposition reconstructs the proposed proof of the integer abc conjecture from a complexity-theoretic perspective. A matrix-rank argument about finding a marked position leads to tensor restrictions, Euclidean geometry, and a simulation of a random-access machine running on its own description."
       }
     ]
+  },
+  {
+    "id": "witt_vectors",
+    "title": "Witt vectors as a data structure",
+    "authors": "",
+    "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. These notes develop Witt vectors as a way to store a residue modulo pˢ in s field elements and compile arithmetic into circuits over the field with p elements. The compiler preserves formal identities, degree and order of vanishing. Along the way we count closed walks, test polynomial identities and see how carries enter Taylor expansions.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-13T17:23:18Z",
+        "sha256": "af86403d8c314864a9113ffe66b18f853dc2880799731bfa815643cab7e9fad4",
+        "bytes": 141208,
+        "path": "archive/af86403d8c314864a9113ffe66b18f853dc2880799731bfa815643cab7e9fad4/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/e21544833b0d4d31ee705e3ee3ad6cdabfc2342a/papers/witt_vectors.pdf",
+        "sourceCommit": "e21544833b0d4d31ee705e3ee3ad6cdabfc2342a",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/e21544833b0d4d31ee705e3ee3ad6cdabfc2342a",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/49140093260",
+        "title": "Witt vectors as a data structure",
+        "authors": "",
+        "abstract": "How do you double a number modulo 4? Adding it to itself and multiplying it by 2 give the same answer on every bit string, yet the obvious circuits compute different formal polynomials. These notes develop Witt vectors as a way to store a residue modulo pˢ in s field elements and compile arithmetic into circuits over the field with p elements. The compiler preserves formal identities, degree and order of vanishing. Along the way we count closed walks, test polynomial identities and see how carries enter Taylor expansions."
+      }
+    ]
   }
 ]
