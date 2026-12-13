@@ -1,0 +1,5 @@
+{
+  "title": "The abc conjecture: Prime factors, shared bits, and diagonalization",
+  "authors": "",
+  "abstract": "Every prime p costs log₂ p dollars to unlock. Additional copies are free. Alice and Bob choose coprime positive integers a and b, and Charlie sells their sum c for log₂ c dollars after the team pays for all the prime factors of abc. Can they keep even one percent of the sale price on arbitrarily large sales? This exposition reconstructs the proposed proof of the integer abc conjecture from a complexity-theoretic perspective. A matrix-rank argument about finding a marked position leads to tensor restrictions, Euclidean geometry, and a simulation of a random-access machine running on its own description."
+}
