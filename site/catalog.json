@@ -884,5 +884,27 @@
         "abstract": "These notes give a proof of the Ramanujan bound for the Lubotzky–Phillips–Sarnak graphs aimed at advanced undergraduates. We count closed walks that never immediately reverse a step, even where the last step meets the first. A sum-of-squares identity turns this count into a difference of two counts on an infinite graph of marked plane lattices. An exact count on that graph lets us parametrize the walks using finite fields. The sharp eigenvalue bound then comes from a square-root estimate for how often a polynomial splits, proved by linear algebra."
       }
     ]
+  },
+  {
+    "id": "arithmetic_tensor_geometry",
+    "title": "Arithmetic tensor geometry",
+    "authors": "",
+    "abstract": "How much can the rank of an integer matrix drop at all primes put together? One nonzero minor bounds the total loss. These lecture notes follow this question from Smith normal form to Strassen’s asymptotic spectrum and a tensor approximation theorem that lets us choose a different approximation at every prime. We then explore a model of the abc argument. Taking the degree-one part of a tensor power turns a linear test into a rank gap, and the strict triangle inequality explains where Euclidean geometry enters the proof.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-15T21:22:47Z",
+        "sha256": "4f9a7aac1ebf6c97dcdb258e0818cb447646dae5349980e53b28c08b085f8591",
+        "bytes": 293279,
+        "path": "archive/4f9a7aac1ebf6c97dcdb258e0818cb447646dae5349980e53b28c08b085f8591/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/2b9975bb4b5c4e1f1e8b7860ba9854a0890ed935/papers/arithmetic_tensor_geometry.pdf",
+        "sourceCommit": "2b9975bb4b5c4e1f1e8b7860ba9854a0890ed935",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/2b9975bb4b5c4e1f1e8b7860ba9854a0890ed935",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/49650680963",
+        "title": "Arithmetic tensor geometry",
+        "authors": "",
+        "abstract": "How much can the rank of an integer matrix drop at all primes put together? One nonzero minor bounds the total loss. These lecture notes follow this question from Smith normal form to Strassen’s asymptotic spectrum and a tensor approximation theorem that lets us choose a different approximation at every prime. We then explore a model of the abc argument. Taking the degree-one part of a tensor power turns a linear test into a rank gap, and the strict triangle inequality explains where Euclidean geometry enters the proof."
+      }
+    ]
   }
 ]
