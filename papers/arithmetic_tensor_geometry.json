@@ -1,0 +1,5 @@
+{
+  "title": "Arithmetic tensor geometry",
+  "authors": "",
+  "abstract": "How much can the rank of an integer matrix drop at all primes put together? One nonzero minor bounds the total loss. These lecture notes follow this question from Smith normal form to Strassen’s asymptotic spectrum and a tensor approximation theorem that lets us choose a different approximation at every prime. We then explore a model of the abc argument. Taking the degree-one part of a tensor power turns a linear test into a rank gap, and the strict triangle inequality explains where Euclidean geometry enters the proof."
+}
