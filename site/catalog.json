@@ -906,5 +906,27 @@
         "abstract": "How much can the rank of an integer matrix drop at all primes put together? One nonzero minor bounds the total loss. These lecture notes follow this question from Smith normal form to Strassen’s asymptotic spectrum and a tensor approximation theorem that lets us choose a different approximation at every prime. We then explore a model of the abc argument. Taking the degree-one part of a tensor power turns a linear test into a rank gap, and the strict triangle inequality explains where Euclidean geometry enters the proof."
       }
     ]
+  },
+  {
+    "id": "auxiliary_codes",
+    "title": "Auxiliary codes and the abc problem",
+    "authors": "",
+    "abstract": "Alice sends a codeword. Bob receives just one symbol, at a coordinate chosen secretly by Charlie. How many transmissions does it take to simulate a second code? We use this problem to explain the direct argument for abc. A classical number-theoretic strategy is to construct an auxiliary integer, prove that it is nonzero, and show that it is too divisible for its size. Here we construct an auxiliary code. The analogue of proving nonvanishing is designing an efficient communication algorithm.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-17T16:31:02Z",
+        "sha256": "2f01c94a688af2d0bd5210abaa946698585eff4c9162eea5c8f4656c79ac0769",
+        "bytes": 432416,
+        "path": "archive/2f01c94a688af2d0bd5210abaa946698585eff4c9162eea5c8f4656c79ac0769/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/df1d99e779e44491a8298bebe8cdddfd45dc3edb/papers/auxiliary_codes.pdf",
+        "sourceCommit": "df1d99e779e44491a8298bebe8cdddfd45dc3edb",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/df1d99e779e44491a8298bebe8cdddfd45dc3edb",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/50101868258",
+        "title": "Auxiliary codes and the abc problem",
+        "authors": "",
+        "abstract": "Alice sends a codeword. Bob receives just one symbol, at a coordinate chosen secretly by Charlie. How many transmissions does it take to simulate a second code? We use this problem to explain the direct argument for abc. A classical number-theoretic strategy is to construct an auxiliary integer, prove that it is nonzero, and show that it is too divisible for its size. Here we construct an auxiliary code. The analogue of proving nonvanishing is designing an efficient communication algorithm."
+      }
+    ]
   }
 ]
