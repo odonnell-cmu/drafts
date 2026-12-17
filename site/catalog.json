@@ -928,5 +928,27 @@
         "abstract": "Alice sends a codeword. Bob receives just one symbol, at a coordinate chosen secretly by Charlie. How many transmissions does it take to simulate a second code? We use this problem to explain the direct argument for abc. A classical number-theoretic strategy is to construct an auxiliary integer, prove that it is nonzero, and show that it is too divisible for its size. Here we construct an auxiliary code. The analogue of proving nonvanishing is designing an efficient communication algorithm."
       }
     ]
+  },
+  {
+    "id": "simple_shadow_tomography",
+    "title": "simple_shadow_tomography",
+    "authors": "Ryan O’Donnell",
+    "abstract": "",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-17T18:52:22Z",
+        "sha256": "68144b8cebb79e92b95a827a6a9ad9f4def64a74aa7aad2de35344fe45ae26d5",
+        "bytes": 187072,
+        "path": "archive/68144b8cebb79e92b95a827a6a9ad9f4def64a74aa7aad2de35344fe45ae26d5/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/015de9f293ba0725db2884c914b1eeb7c71fe8bb/papers/simple_shadow_tomography.pdf",
+        "sourceCommit": "015de9f293ba0725db2884c914b1eeb7c71fe8bb",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/015de9f293ba0725db2884c914b1eeb7c71fe8bb",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/50131205494",
+        "title": "simple_shadow_tomography",
+        "authors": "Ryan O’Donnell",
+        "abstract": ""
+      }
+    ]
   }
 ]
