@@ -1,0 +1,5 @@
+{
+  "title": "An outline of the proof of the abc conjecture",
+  "authors": "",
+  "abstract": "How small can two matrix-weighted Witt multiplicity codes be if they share a repetition code? This four-page outline organizes the proposed proof of abc into an arithmetic construction, Euclidean spectral geometry, integer tensor congruence, and a code dimension lower bound. It explains how divisibility and the ability to detect a distinguished factor in a tensor product give competing bounds on code dimension, and deduces abc from the four theorem statements."
+}
