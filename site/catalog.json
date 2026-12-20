@@ -950,5 +950,27 @@
         "abstract": ""
       }
     ]
+  },
+  {
+    "id": "abc-outline",
+    "title": "An outline of the proof of the abc conjecture",
+    "authors": "",
+    "abstract": "How small can two matrix-weighted Witt multiplicity codes be if they share a repetition code? This four-page outline organizes the proposed proof of abc into an arithmetic construction, Euclidean spectral geometry, integer tensor congruence, and a code dimension lower bound. It explains how divisibility and the ability to detect a distinguished factor in a tensor product give competing bounds on code dimension, and deduces abc from the four theorem statements.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-20T17:39:01Z",
+        "sha256": "b2646ded4d5b8cd79a4511aeb5ab80d682d714c335e8cb8bf70645133a9149f9",
+        "bytes": 145618,
+        "path": "archive/b2646ded4d5b8cd79a4511aeb5ab80d682d714c335e8cb8bf70645133a9149f9/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/132fd6a1e6ae3b5d17b3c64aa6408032195689ff/papers/abc-outline.pdf",
+        "sourceCommit": "132fd6a1e6ae3b5d17b3c64aa6408032195689ff",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/132fd6a1e6ae3b5d17b3c64aa6408032195689ff",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/50657942656",
+        "title": "An outline of the proof of the abc conjecture",
+        "authors": "",
+        "abstract": "How small can two matrix-weighted Witt multiplicity codes be if they share a repetition code? This four-page outline organizes the proposed proof of abc into an arithmetic construction, Euclidean spectral geometry, integer tensor congruence, and a code dimension lower bound. It explains how divisibility and the ability to detect a distinguished factor in a tensor product give competing bounds on code dimension, and deduces abc from the four theorem statements."
+      }
+    ]
   }
 ]
