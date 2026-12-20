@@ -972,5 +972,27 @@
         "abstract": "How small can two matrix-weighted Witt multiplicity codes be if they share a repetition code? This four-page outline organizes the proposed proof of abc into an arithmetic construction, Euclidean spectral geometry, integer tensor congruence, and a code dimension lower bound. It explains how divisibility and the ability to detect a distinguished factor in a tensor product give competing bounds on code dimension, and deduces abc from the four theorem statements."
       }
     ]
+  },
+  {
+    "id": "hurwitz-and-the-square",
+    "title": "hurwitz and the square",
+    "authors": "Ryan O’Donnell",
+    "abstract": "",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-20T19:21:50Z",
+        "sha256": "e0c4ae0607305e16b2a3349183eda0a1871cc23404f11f07ed6d2922bbfcac8b",
+        "bytes": 184329,
+        "path": "archive/e0c4ae0607305e16b2a3349183eda0a1871cc23404f11f07ed6d2922bbfcac8b/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/388f879b0882103352affbe3b47db6ac2f7b2a80/papers/hurwitz-and-the-square.pdf",
+        "sourceCommit": "388f879b0882103352affbe3b47db6ac2f7b2a80",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/388f879b0882103352affbe3b47db6ac2f7b2a80",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/50668987110",
+        "title": "hurwitz and the square",
+        "authors": "Ryan O’Donnell",
+        "abstract": ""
+      }
+    ]
   }
 ]
