@@ -975,9 +975,9 @@
   },
   {
     "id": "hurwitz-and-the-square",
-    "title": "hurwitz and the square",
-    "authors": "Ryan O’Donnell",
-    "abstract": "",
+    "title": "Hurwitz and the Euclidean plane",
+    "authors": "",
+    "abstract": "Over the complex numbers, is the minimum number of bilinear squares in Hurwitz’s identity superlinear by a fixed power? We show that this is equivalent to the sharp exponent √2, to the existence of a non-tree Strassen metric, and to every finite planar Euclidean metric being Strassen. One uncrossing identity gives the upper bound, proves midpoint convexity, and forces a normed plane to be Euclidean.",
     "versions": [
       {
         "number": 1,
@@ -992,6 +992,20 @@
         "title": "hurwitz and the square",
         "authors": "Ryan O’Donnell",
         "abstract": ""
+      },
+      {
+        "number": 2,
+        "recordedAt": "2026-12-21T03:17:17Z",
+        "sha256": "70cdd6c03d0542006d9ef94738a375676a5f4bc5fc6e264b81eb2caa68c98345",
+        "bytes": 259233,
+        "path": "archive/70cdd6c03d0542006d9ef94738a375676a5f4bc5fc6e264b81eb2caa68c98345/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/806a67388d305ee56e2e7d95d691541f8bfc1458/papers/hurwitz-and-the-square.pdf",
+        "sourceCommit": "806a67388d305ee56e2e7d95d691541f8bfc1458",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/806a67388d305ee56e2e7d95d691541f8bfc1458",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/50720099162",
+        "title": "Hurwitz and the Euclidean plane",
+        "authors": "",
+        "abstract": "Over the complex numbers, is the minimum number of bilinear squares in Hurwitz’s identity superlinear by a fixed power? We show that this is equivalent to the sharp exponent √2, to the existence of a non-tree Strassen metric, and to every finite planar Euclidean metric being Strassen. One uncrossing identity gives the upper bound, proves midpoint convexity, and forces a normed plane to be Euclidean."
       }
     ]
   }
