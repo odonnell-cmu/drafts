@@ -1008,5 +1008,27 @@
         "abstract": "Over the complex numbers, is the minimum number of bilinear squares in Hurwitz’s identity superlinear by a fixed power? We show that this is equivalent to the sharp exponent √2, to the existence of a non-tree Strassen metric, and to every finite planar Euclidean metric being Strassen. One uncrossing identity gives the upper bound, proves midpoint convexity, and forces a normed plane to be Euclidean."
       }
     ]
+  },
+  {
+    "id": "Tensor-pencils",
+    "title": "A tensor height estimate in two coefficients",
+    "authors": "",
+    "abstract": "How much can the rank of an integer matrix X drop when we replace it by aX − bY? A short determinant argument suggests a tensor analogue. We show that the resulting inequality is equivalent to the tensor height estimate over each number field, and give a formulation using only finite arrays and linear maps.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-21T04:14:32Z",
+        "sha256": "e0a7101b0c1dcf0ab160d0bedcfb6c75cb8bb7a6a89cd38c936dab73d781b5cb",
+        "bytes": 180114,
+        "path": "archive/e0a7101b0c1dcf0ab160d0bedcfb6c75cb8bb7a6a89cd38c936dab73d781b5cb/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/317e490faba8dcdf4505f6dea674d5ace810f068/papers/Tensor-pencils.pdf",
+        "sourceCommit": "317e490faba8dcdf4505f6dea674d5ace810f068",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/317e490faba8dcdf4505f6dea674d5ace810f068",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/50726636978",
+        "title": "A tensor height estimate in two coefficients",
+        "authors": "",
+        "abstract": "How much can the rank of an integer matrix X drop when we replace it by aX − bY? A short determinant argument suggests a tensor analogue. We show that the resulting inequality is equivalent to the tensor height estimate over each number field, and give a formulation using only finite arrays and linear maps."
+      }
+    ]
   }
 ]
