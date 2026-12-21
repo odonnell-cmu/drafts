@@ -1,0 +1,5 @@
+{
+  "title": "A tensor height estimate in two coefficients",
+  "authors": "",
+  "abstract": "How much can the rank of an integer matrix X drop when we replace it by aX − bY? A short determinant argument suggests a tensor analogue. We show that the resulting inequality is equivalent to the tensor height estimate over each number field, and give a formulation using only finite arrays and linear maps."
+}
