@@ -1,0 +1,5 @@
+{
+  "title": "Strassen metrics and tree metrics",
+  "authors": "",
+  "abstract": "Over every field there is a Strassen metric that is not a tree metric. We give a proof from computational complexity. Assuming that every Strassen metric is a tree metric, we use Strassen duality to obtain two algorithms for counting accepting paths modulo a prime. One speeds up a batch of computations, and the other simulates a computation in small space with a single pass over its input in a suitable order. Together they contradict a time hierarchy theorem."
+}
