@@ -1030,5 +1030,27 @@
         "abstract": "How much can the rank of an integer matrix X drop when we replace it by aX − bY? A short determinant argument suggests a tensor analogue. We show that the resulting inequality is equivalent to the tensor height estimate over each number field, and give a formulation using only finite arrays and linear maps."
       }
     ]
+  },
+  {
+    "id": "Strassen-Metrics-and-Tree-Metrics",
+    "title": "Strassen metrics and tree metrics",
+    "authors": "",
+    "abstract": "Over every field there is a Strassen metric that is not a tree metric. We give a proof from computational complexity. Assuming that every Strassen metric is a tree metric, we use Strassen duality to obtain two algorithms for counting accepting paths modulo a prime. One speeds up a batch of computations, and the other simulates a computation in small space with a single pass over its input in a suitable order. Together they contradict a time hierarchy theorem.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-23T17:18:30Z",
+        "sha256": "8aad4200ab66851229cbf3ff4ee13f5d32c68a13bf7200f51c79eec90a92882a",
+        "bytes": 617619,
+        "path": "archive/8aad4200ab66851229cbf3ff4ee13f5d32c68a13bf7200f51c79eec90a92882a/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/720d68ef9f95e131e835b420f7637db9a3b2c0ed/papers/Strassen-Metrics-and-Tree-Metrics.pdf",
+        "sourceCommit": "720d68ef9f95e131e835b420f7637db9a3b2c0ed",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/720d68ef9f95e131e835b420f7637db9a3b2c0ed",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/51392512738",
+        "title": "Strassen metrics and tree metrics",
+        "authors": "",
+        "abstract": "Over every field there is a Strassen metric that is not a tree metric. We give a proof from computational complexity. Assuming that every Strassen metric is a tree metric, we use Strassen duality to obtain two algorithms for counting accepting paths modulo a prime. One speeds up a batch of computations, and the other simulates a computation in small space with a single pass over its input in a suitable order. Together they contradict a time hierarchy theorem."
+      }
+    ]
   }
 ]
