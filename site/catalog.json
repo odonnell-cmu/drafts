@@ -1033,9 +1033,9 @@
   },
   {
     "id": "Strassen-Metrics-and-Tree-Metrics",
-    "title": "Strassen metrics and tree metrics",
+    "title": "Not all Strassen metrics are tree metrics (and Hurwitz's problem)",
     "authors": "",
-    "abstract": "Over every field there is a Strassen metric that is not a tree metric. We give a proof from computational complexity. Assuming that every Strassen metric is a tree metric, we use Strassen duality to obtain two algorithms for counting accepting paths modulo a prime. One speeds up a batch of computations, and the other simulates a computation in small space with a single pass over its input in a suitable order. Together they contradict a time hierarchy theorem.",
+    "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers, we explain why the existence of such a metric is equivalent to a lower bound of n raised to the power √2 − o(1) for Hurwitz’s sums-of-squares problem. Our proof of the four-point result uses computational complexity. If every Strassen metric were a tree metric, Strassen duality would give us two algorithms for counting accepting paths modulo a prime. One reads the input in a single pass using sublinear space. The other computes the product of a batch of answers in linear time. Together they contradict a time hierarchy theorem.",
     "versions": [
       {
         "number": 1,
@@ -1064,6 +1064,20 @@
         "title": "Strassen metrics and tree metrics",
         "authors": "",
         "abstract": "Over every field there is a Strassen metric that is not a tree metric. We give a proof from computational complexity. Assuming that every Strassen metric is a tree metric, we use Strassen duality to obtain two algorithms for counting accepting paths modulo a prime. One speeds up a batch of computations, and the other simulates a computation in small space with a single pass over its input in a suitable order. Together they contradict a time hierarchy theorem."
+      },
+      {
+        "number": 3,
+        "recordedAt": "2026-12-25T11:32:41Z",
+        "sha256": "464e2313518701b393aeac3cc3333ec5b440eef63baf499611ddd8ba545e195b",
+        "bytes": 845832,
+        "path": "archive/464e2313518701b393aeac3cc3333ec5b440eef63baf499611ddd8ba545e195b/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/59d21368095d03ea4e9e5893217113c4ec4af798/papers/Strassen-Metrics-and-Tree-Metrics.pdf",
+        "sourceCommit": "59d21368095d03ea4e9e5893217113c4ec4af798",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/59d21368095d03ea4e9e5893217113c4ec4af798",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/51778417722",
+        "title": "Not all Strassen metrics are tree metrics (and Hurwitz's problem)",
+        "authors": "",
+        "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers, we explain why the existence of such a metric is equivalent to a lower bound of n raised to the power √2 − o(1) for Hurwitz’s sums-of-squares problem. Our proof of the four-point result uses computational complexity. If every Strassen metric were a tree metric, Strassen duality would give us two algorithms for counting accepting paths modulo a prime. One reads the input in a single pass using sublinear space. The other computes the product of a batch of answers in linear time. Together they contradict a time hierarchy theorem."
       }
     ]
   }
