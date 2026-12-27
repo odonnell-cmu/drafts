@@ -1080,5 +1080,27 @@
         "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers, we explain why the existence of such a metric is equivalent to a lower bound of n raised to the power √2 − o(1) for Hurwitz’s sums-of-squares problem. Our proof of the four-point result uses computational complexity. If every Strassen metric were a tree metric, Strassen duality would give us two algorithms for counting accepting paths modulo a prime. One reads the input in a single pass using sublinear space. The other computes the product of a batch of answers in linear time. Together they contradict a time hierarchy theorem."
       }
     ]
+  },
+  {
+    "id": "Convexity-and-Strassen-Duality",
+    "title": "Convexity and Strassen duality",
+    "authors": "",
+    "abstract": "Suppose a computation is a sum of terms, each using a mixture of resources. How much do we lose if we insist on the same mixture in every term? For compact convex sets of allowed mixtures in a Strassen semiring, fixing the mixture amounts to replacing the logarithmic joint spectrum by its convex hull. Under a unit bound on slopes, the largest possible loss in the exponent is the Hausdorff distance between these two sets. We characterize the vectors that respect every monomial cover and exhibit a three-party tensor for which allowing any fixed number of mixtures still costs an exponential factor.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-27T07:05:24Z",
+        "sha256": "796aed3408fbe41f63044529c0d2ae698806442016702dd8ce6e31be889e3ad5",
+        "bytes": 450588,
+        "path": "archive/796aed3408fbe41f63044529c0d2ae698806442016702dd8ce6e31be889e3ad5/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/1c482bd959248c25bf1d93d0df18e34d39a76f0e/papers/Convexity-and-Strassen-Duality.pdf",
+        "sourceCommit": "1c482bd959248c25bf1d93d0df18e34d39a76f0e",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/1c482bd959248c25bf1d93d0df18e34d39a76f0e",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/52072738114",
+        "title": "Convexity and Strassen duality",
+        "authors": "",
+        "abstract": "Suppose a computation is a sum of terms, each using a mixture of resources. How much do we lose if we insist on the same mixture in every term? For compact convex sets of allowed mixtures in a Strassen semiring, fixing the mixture amounts to replacing the logarithmic joint spectrum by its convex hull. Under a unit bound on slopes, the largest possible loss in the exponent is the Hausdorff distance between these two sets. We characterize the vectors that respect every monomial cover and exhibit a three-party tensor for which allowing any fixed number of mixtures still costs an exponential factor."
+      }
+    ]
   }
 ]
