@@ -1,0 +1,5 @@
+{
+  "title": "Convexity and Strassen duality",
+  "authors": "",
+  "abstract": "Suppose a computation is a sum of terms, each using a mixture of resources. How much do we lose if we insist on the same mixture in every term? For compact convex sets of allowed mixtures in a Strassen semiring, fixing the mixture amounts to replacing the logarithmic joint spectrum by its convex hull. Under a unit bound on slopes, the largest possible loss in the exponent is the Hausdorff distance between these two sets. We characterize the vectors that respect every monomial cover and exhibit a three-party tensor for which allowing any fixed number of mixtures still costs an exponential factor."
+}
