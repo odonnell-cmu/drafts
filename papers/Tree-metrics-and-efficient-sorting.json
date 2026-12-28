@@ -1,0 +1,5 @@
+{
+  "title": "Efficient sorting under the tree hypothesis",
+  "authors": "",
+  "abstract": "Suppose every Strassen metric over a fixed prime field is a tree metric. We show that stable sorting of n records of O(log n) bits each has a bounded-degree binary tensor network of size n(log n)^(1+o(1)) over that field. The main step concerns n disjoint paths of length ℓ. Sending a word along each path takes ℓn word transmissions. With the help of a sparse graph fixed before the paths are known, we express the same equality tests as a sum of networks using at most 4n word transmissions on the paths in each term, together with an arbitrarily small fraction of the input volume on unrestricted links. We obtain the saving by keeping a queue for every path prefix."
+}
