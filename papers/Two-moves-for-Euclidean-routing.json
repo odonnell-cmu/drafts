@@ -1,0 +1,5 @@
+{
+  "title": "Two moves for Euclidean routing",
+  "authors": "",
+  "abstract": "We propose a simplification of the computational part of the proof that every Euclidean metric is a Strassen metric. Borrowing wires in k directions lets us replace a step of a permutation route by diagonal wires. A quadrilateral inequality then lets us pay for a whole chain of diagonals with one additional link. We also give a single induction for approximate sorting, a construction of the one graph needed for degree reduction, and a diagonal argument using clustering at two scales."
+}

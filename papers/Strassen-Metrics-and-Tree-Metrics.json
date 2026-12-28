@@ -1,5 +1,5 @@
 {
   "title": "Not all Strassen metrics are tree metrics (and Hurwitz's problem)",
   "authors": "",
-  "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers, we explain why the existence of such a metric is equivalent to a lower bound of n raised to the power √2 − o(1) for Hurwitz’s sums-of-squares problem. Our proof of the four-point result uses computational complexity. If every Strassen metric were a tree metric, Strassen duality would give us two algorithms for counting accepting paths modulo a prime. One reads the input in a single pass using sublinear space. The other computes the product of a batch of answers in linear time. Together they contradict a time hierarchy theorem."
+  "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers we explain why the existence of such a metric is equivalent to a sharp lower bound for Hurwitz’s sums-of-squares problem. If all Strassen metrics were tree metrics, we could sort efficiently and exploit the repeated wiring of a RAM memory check to evaluate a counting computation faster than its running time. A direct diagonal argument gives a contradiction."
 }
