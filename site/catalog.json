@@ -1035,7 +1035,7 @@
     "id": "Strassen-Metrics-and-Tree-Metrics",
     "title": "Not all Strassen metrics are tree metrics (and Hurwitz's problem)",
     "authors": "",
-    "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers, we explain why the existence of such a metric is equivalent to a lower bound of n raised to the power √2 − o(1) for Hurwitz’s sums-of-squares problem. Our proof of the four-point result uses computational complexity. If every Strassen metric were a tree metric, Strassen duality would give us two algorithms for counting accepting paths modulo a prime. One reads the input in a single pass using sublinear space. The other computes the product of a batch of answers in linear time. Together they contradict a time hierarchy theorem.",
+    "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers we explain why the existence of such a metric is equivalent to a sharp lower bound for Hurwitz’s sums-of-squares problem. If all Strassen metrics were tree metrics, we could sort efficiently and exploit the repeated wiring of a RAM memory check to evaluate a counting computation faster than its running time. A direct diagonal argument gives a contradiction.",
     "versions": [
       {
         "number": 1,
@@ -1078,6 +1078,20 @@
         "title": "Not all Strassen metrics are tree metrics (and Hurwitz's problem)",
         "authors": "",
         "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers, we explain why the existence of such a metric is equivalent to a lower bound of n raised to the power √2 − o(1) for Hurwitz’s sums-of-squares problem. Our proof of the four-point result uses computational complexity. If every Strassen metric were a tree metric, Strassen duality would give us two algorithms for counting accepting paths modulo a prime. One reads the input in a single pass using sublinear space. The other computes the product of a batch of answers in linear time. Together they contradict a time hierarchy theorem."
+      },
+      {
+        "number": 4,
+        "recordedAt": "2026-12-28T12:31:27Z",
+        "sha256": "914416989003b6e97b26c633ac6c60e174b930be52fa436d8e593c7d9501d7e0",
+        "bytes": 744514,
+        "path": "archive/914416989003b6e97b26c633ac6c60e174b930be52fa436d8e593c7d9501d7e0/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/ce7e26ddb1ed6d1918f1cc8275297cb398828cfa/papers/Strassen-Metrics-and-Tree-Metrics.pdf",
+        "sourceCommit": "ce7e26ddb1ed6d1918f1cc8275297cb398828cfa",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/ce7e26ddb1ed6d1918f1cc8275297cb398828cfa",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/52295516002",
+        "title": "Not all Strassen metrics are tree metrics (and Hurwitz's problem)",
+        "authors": "",
+        "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. Over the complex numbers we explain why the existence of such a metric is equivalent to a sharp lower bound for Hurwitz’s sums-of-squares problem. If all Strassen metrics were tree metrics, we could sort efficiently and exploit the repeated wiring of a RAM memory check to evaluate a counting computation faster than its running time. A direct diagonal argument gives a contradiction."
       }
     ]
   },
@@ -1100,6 +1114,28 @@
         "title": "Convexity and Strassen duality",
         "authors": "",
         "abstract": "Suppose a computation is a sum of terms, each using a mixture of resources. How much do we lose if we insist on the same mixture in every term? For compact convex sets of allowed mixtures in a Strassen semiring, fixing the mixture amounts to replacing the logarithmic joint spectrum by its convex hull. Under a unit bound on slopes, the largest possible loss in the exponent is the Hausdorff distance between these two sets. We characterize the vectors that respect every monomial cover and exhibit a three-party tensor for which allowing any fixed number of mixtures still costs an exponential factor."
+      }
+    ]
+  },
+  {
+    "id": "Two-moves-for-Euclidean-routing",
+    "title": "Two moves for Euclidean routing",
+    "authors": "",
+    "abstract": "We propose a simplification of the computational part of the proof that every Euclidean metric is a Strassen metric. Borrowing wires in k directions lets us replace a step of a permutation route by diagonal wires. A quadrilateral inequality then lets us pay for a whole chain of diagonals with one additional link. We also give a single induction for approximate sorting, a construction of the one graph needed for degree reduction, and a diagonal argument using clustering at two scales.",
+    "versions": [
+      {
+        "number": 1,
+        "recordedAt": "2026-12-28T12:31:27Z",
+        "sha256": "ff496cf96e6a5e2aeb28e3884b759d0989e596c5ccd476e51b29e21220a84fd7",
+        "bytes": 395836,
+        "path": "archive/ff496cf96e6a5e2aeb28e3884b759d0989e596c5ccd476e51b29e21220a84fd7/draft.pdf",
+        "pdfUrl": "https://github.com/odonnell-cmu/drafts/blob/ce7e26ddb1ed6d1918f1cc8275297cb398828cfa/papers/Two-moves-for-Euclidean-routing.pdf",
+        "sourceCommit": "ce7e26ddb1ed6d1918f1cc8275297cb398828cfa",
+        "sourceUrl": "https://github.com/odonnell-cmu/drafts/commit/ce7e26ddb1ed6d1918f1cc8275297cb398828cfa",
+        "evidenceUrl": "https://github.com/odonnell-cmu/drafts/actions/runs/52295516002",
+        "title": "Two moves for Euclidean routing",
+        "authors": "",
+        "abstract": "We propose a simplification of the computational part of the proof that every Euclidean metric is a Strassen metric. Borrowing wires in k directions lets us replace a step of a permutation route by diagonal wires. A quadrilateral inequality then lets us pay for a whole chain of diagonals with one additional link. We also give a single induction for approximate sorting, a construction of the one graph needed for degree reduction, and a diagonal argument using clustering at two scales."
       }
     ]
   }
