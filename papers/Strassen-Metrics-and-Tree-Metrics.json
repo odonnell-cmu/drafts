@@ -1,5 +1,5 @@
 {
   "title": "Not all Strassen metrics are tree metrics (and Hurwitz's problem)",
   "authors": "",
-  "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. We prove this first over finite prime fields. If every Strassen metric were a tree metric, efficient sorting and the repeated structure of a RAM memory check would give a simulation contradicting a time hierarchy theorem for counting RAMs with advice. A geometric argument extends the result to every field. Over the complex numbers we deduce that expressing the product of two sums of N squares requires at least N^(√2 − o(1)) squares of bilinear forms."
+  "abstract": "Over every field there is a Strassen metric on four points that is not a tree metric. We first prove an unconditional lower bound for stable sorting by bounded-degree binary tensor networks over finite prime fields. If every Strassen metric were a tree metric, we could sort with fewer wires than this bound permits. A geometric argument extends the four-point theorem to arbitrary fields. Over the complex numbers we deduce that expressing the product of two sums of N squares requires at least N^(√2 − o(1)) squares of bilinear forms."
 }
